@@ -1,6 +1,6 @@
 ## Lighttpd
 
-The following configuration is similar to what is used on [xyon.k.vu](https://xyon.k.vu).
+The following configuration is similar to what is used on [xyon.k.vu](https://xyon.k.vu/api).
 ```
 $HTTP["host"] =~ "(^|\.)xyon.k.vu$" {
 	$HTTP["url"] =~ "^/api" {
