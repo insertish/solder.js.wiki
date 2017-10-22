@@ -7,6 +7,10 @@
 - [Adding mods and a modloader](https://github.com/mcrocks999/solder.js/wiki/Adding-mods-and-a-modloader)
 - [Example web server proxy configs](https://github.com/mcrocks999/solder.js/wiki/Example-web-server-proxy-configs)
 
+## Additional help
+
+- [HELP! No modpacks appear to import!](https://github.com/mcrocks999/solder.js/wiki/HELP:-No-modpacks-appear-to-import!)
+
 ## API endpoints
 
 **solder.js specific endpoints**
