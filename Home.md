@@ -2,11 +2,10 @@
 
 ## Documentation
 
-- [Getting Started]()
-- [Configuring solder.js and Technic]()
-- [Adding mods]()
-- [Zip file structure]()
-- [Example web server proxy configs]()
+- [Getting Started](https://github.com/mcrocks999/solder.js/wiki/Getting-Started)
+- [Configuring solder.js and Technic](https://github.com/mcrocks999/solder.js/wiki/Linking-solder.js-with-Technic)
+- [Adding mods and a modloader](https://github.com/mcrocks999/solder.js/wiki/Adding-mods-and-a-modloader)
+- [Example web server proxy configs](https://github.com/mcrocks999/solder.js/wiki/Example-web-server-proxy-configs)
 
 ## API endpoints
 
