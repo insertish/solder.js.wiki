@@ -11,11 +11,11 @@
 
 **solder.js specific endpoints**
 
-- [/api/resources/:slug/:resource]()
+- [/api/resources/:slug/:resource](https://github.com/mcrocks999/solder.js/wiki/API-Endpoints)
 
 **Solder endpoints that weren't ever documented**
 
-- [/api/verify/:token]()
+- [/api/verify/:token](https://github.com/mcrocks999/solder.js/wiki/API-Endpoints)
 
 **TechnicSolder endpoints**
 
