@@ -3,7 +3,6 @@
 ## Documentation
 
 - [Getting Started]()
-- [Updating solder.js]()
 - [Configuring solder.js and Technic]()
 - [Adding mods]()
 - [Zip file structure]()
