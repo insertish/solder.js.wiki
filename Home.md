@@ -9,7 +9,7 @@
 
 ## Additional help
 
-- [HELP! No modpacks appear to import!](https://github.com/mcrocks999/solder.js/wiki/HELP:-No-modpacks-appear-to-import!)
+- [Join the Discord server!](https://discord.gg/adwp8Rb)
 
 ## API endpoints
 
