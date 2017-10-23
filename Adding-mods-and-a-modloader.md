@@ -62,3 +62,7 @@ You will need to follow a specific zip file structure in order to correctly inst
 ```
 
 4. Make sure all information is correct, any other information such as md5 hashes and build information along with other small bits of information are automatically generated upon request.
+
+5. You can now either link this with an existing Technic modpack or go to [create a modpack](https://www.technicpack.net/modpack/create) and go to import.
+
+![Demo](https://i.imgur.com/6QVqDCN.gif)
