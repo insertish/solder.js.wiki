@@ -1,4 +1,4 @@
-#### THIS BUG HAS BEEN FIXED
+# THIS BUG HAS BEEN FIXED
 
 First of all, you are probably not going to succeed at linking a already existing modpack if you have this problem. You first are going to want to go to import a modpack, which can be found here: (after going into create a modpack)
 
